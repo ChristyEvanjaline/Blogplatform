@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | BlogPlatform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>BlogPlatform</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="create-post.html">Create Post</a>
+            <button onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2>My Dashboard</h2>
+        <p>Welcome to your blogging space!</p>
+        <a href="create-post.html" class="btn">Write a New Blog</a>
+        <h2>All Blog Posts</h2>
+        <div id="posts" class="post-grid">Loading posts...</div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

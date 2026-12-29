@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Post | BlogPlatform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>BlogPlatform</h1>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <button onclick="logout()">Logout</button>
+        </nav>
+    </header>
+
+    <div class="form-container">
+        <h2>Write Your Blog</h2>
+        <form id="postForm">
+            <input type="text" id="title" placeholder="Blog Title" required>
+            <textarea id="content" placeholder="Write your story..." required rows="8"></textarea>
+            <button type="submit">Publish Post</button>
+            <p id="postMessage"></p>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
